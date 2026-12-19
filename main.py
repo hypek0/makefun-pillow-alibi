@@ -1,6 +1,6 @@
 import os
 
-LINE = "Blame me? I let go of Rani at 6:47 after 214 mornings; she pressed snooze herself — I'm the pillow, not her accomplice."
+LINE = "I muffled Rani's 6:47 alarm on purpose: after 214 nights of drool and 9 snooze-punches a morning, I held her head down—and finally slept like I deserved."
 
 
 def main():

@@ -4,7 +4,7 @@
 
 # The Pillow's Alibi
 
-The pillow is tired of taking the blame for Rani's late mornings. After 214 mornings together, it finally lets go at 6:47 — and points out that Rani pressed snooze herself.
+This time the pillow owns up: at 6:47 it deliberately smothered the alarm, worn down by 214 nights of drool-soaked fabric and getting punched awake every time Rani hunted for snooze. It kept her head pressed into the mattress, and at last got some rest itself.
 
 The punchline flips the usual excuse: the pillow was never her accomplice, just the nearest soft object to accuse — the real culprit was awake enough to choose five more minutes.
 
